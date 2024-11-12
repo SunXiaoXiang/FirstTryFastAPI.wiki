@@ -34,8 +34,7 @@ def test_sys_version(capsys):
 tox
 ```
 
-
-![[Pasted image 20241111164930.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/01.png)
 
 ## http操作、幂等、非幂等
 
