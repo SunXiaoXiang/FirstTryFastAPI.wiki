@@ -9,14 +9,14 @@ conda activate fastapi_env
 pip install fastapi jupyterlab
 ```
 
-![[Pasted image 20241110232938.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch0/01.png)
 
 
 ## 测试 jupyter lab 和 fastapi 的安装
 ```bash
 jupyter lab
 ```
-![[Pasted image 20241110233810.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch0/02.png)
 
 
 # UV创建环境并安装
@@ -28,7 +28,7 @@ jupyter lab
 python --version
 ```
 
-![[Pasted image 20241111161023.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch0/03.png)
 
 2. codespaces 默认的环境是3.12.1。 教材中使用的是3.10，安装虚拟环境，并更换python版本
 
@@ -38,7 +38,7 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 #mac 系统还可以如下安装
 brew install uv
 ```
-![[Pasted image 20241111161149.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch0/04.png)
 
 
 3. 适用uv安装虚拟环境，并安装python3.10。uv的文档地址 https://docs.astral.sh/uv
@@ -59,7 +59,7 @@ which python
 python --version
 ```
 
-![[Pasted image 20241111161819.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch0/05.png)
 
 4. 安装uvicorn、fastapi、pytest、ruff等，（并未安装jupyterlab）, 并在vscode 扩展中安装 Ruff。
 
@@ -70,7 +70,7 @@ source .venv/bin/activate
 uv pip install "fastapi[standard]" pytest ruff uvicorn
 ```
 
-![[Pasted image 20241111162744.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch0/06.png)
 
 5. 创建工作目录
 ```bash
@@ -80,19 +80,19 @@ uv add ruff
 uvx ruff check
 ```
 
-![[Pasted image 20241111163603.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch0/07.png)
 
 6. 为hello.py编写测试用例
 
-![[Pasted image 20241111164139.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch0/08.png)
 
-![[Pasted image 20241111164121.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch0/09.png)
 7. 为hello.py测试用例覆盖度
 ```bash
 uv pip install pytest-cov
 pytest --cov=hello --cov-report=term-missing
 ```
-![[Pasted image 20241111203710.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch0/10.png)
 8. 使用tox配置
 ```ini
 #tox.ini
@@ -128,7 +128,7 @@ tox
 ```
 因依赖项都配置在requirements.txt中，在执行tox时会先安装所有依赖项，并执行代码检查和代码测试。
 
-![[Pasted image 20241112083031.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch0/11.png)
 
 ```bash
 uv pip install "fastapi[standard]"
