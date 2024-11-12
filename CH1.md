@@ -160,7 +160,7 @@ def test_HelloWorld():
  pytest
 ```
 
-![[Pasted image 20241111170855.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/02.png)
 
 运行并检查结果
 ```bash
@@ -169,18 +169,19 @@ uvicorn simple:app --reload
 fastapi dev simple.py
 ```
 
-![[Pasted image 20241111171339.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/03.png)
 
 在端口配置中设置该转发规则
 
-![[Pasted image 20241111171406.png]]
-在浏览器中可以查看到fastapi的hello world。
-![[Pasted image 20241111171426.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/03.png)
 
-![[Pasted image 20241111171511.png]]
+在浏览器中可以查看到fastapi的hello world。
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/04.png)
+
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/05.png)
 
 点击该接口，点击parameters 中 try it out，点击Execute，在server response中可以查看到代码中的 hello world。
-![[Pasted image 20241111171554.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/06.png)
 ## 1.2 路径参数
 重构simple.py代码，将HelloWorld，改为read_root.
 ```python
@@ -218,19 +219,19 @@ assert response.json() == {"item_id": item_id}
  pytest
 ```
 
-![[Pasted image 20241111172501.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/07.png)
 
 运行并检查结果
 ```bash
 uvicorn simple:app --reload
 ```
 在item_id中填入2，并Execute，返回正确结果。
-![[Pasted image 20241111172919.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/08.png)
 
 在item_id中填入10.1（非int），并Execute，返回报错。
-![[Pasted image 20241111172945.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/09.png)
 在item_id中填入path0（非int），并Execute，返回报错。
-![[Pasted image 20241111173015.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/010.png)
 
 
 ## 1.3 预设值
@@ -288,9 +289,9 @@ def test_get_model_resnet():
  pytest
 ```
 
-![[Pasted image 20241111202914.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/11.png)
 
-![[Pasted image 20241111203250.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/12.png)
 
 
 ## 1.4 获得枚举值
@@ -320,7 +321,7 @@ def test_read_file():
 tox
 ```
 
-![[Pasted image 20241112221631.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/13.png)
 
 # 1.2 查询参数
 
@@ -349,7 +350,9 @@ uvicorn simple:app --reload
 ```
 
  访问路径“items/?skip=0&limit=2”，json返回为
-![[Pasted image 20241112222335.png]]添加测试代码
+
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/14.png)
+添加测试代码
 ```python
 def test_read_item_default():
 	response = client.get("/items/")
@@ -377,7 +380,8 @@ def test_read_item_skip_1_limit_1():
 tox
 ```
 
-![[Pasted image 20241112222847.png]]
+
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/15.png)
 
 ## 1.2.2 必需查询参数
 
@@ -398,10 +402,12 @@ uvicorn simple:app --reload
 ```
 
  访问路径“items/4?needy=yes”，json返回为
-![[Pasted image 20241112231653.png]]
+
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/16.png)
 
  访问路径“items/4?needy=no”，json返回为
-![[Pasted image 20241112231715.png]]
+
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/17.png)
 
  访问路径“items/4”，json返回为会报错 {"detail":[{"type":"missing","loc":["query","needy"],"msg":"Field required","input":null,"url":"[https://errors.pydantic.dev/2.5/v/missing"}]}"}](https://errors.pydantic.dev/2.5/v/missing%22%7D%5D%7D%22%7D)
 
@@ -410,7 +416,8 @@ uvicorn simple:app --reload
 tox
 ```
 
-![[Pasted image 20241112232646.png]]
+
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch1/18.png)
 
 ## 1.2.3 可选查询参数
 
