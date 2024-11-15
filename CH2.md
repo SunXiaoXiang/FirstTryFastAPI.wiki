@@ -20,9 +20,9 @@ async def read_item(item_id: int):
 ```
 
 输入网址，无法访问“detail，Not Found”
-![[Pasted image 20241115174810.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch2/01.png)
 添加/docs地址后，可以在Item_id填入2，并Execute。
-![[Pasted image 20241115174743.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch2/02.png)
 
 备注：教程内容，实际中使用单元测试完成
 ```python
@@ -76,7 +76,7 @@ def test_read_item_negative_id():
 ```bash
 tox
 ```
-![[Pasted image 20241115210443.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch2/03.png)
 source control 将代码推送到github。
 
 ##  2.1.2 请求体参数 多个查询参数
@@ -95,10 +95,10 @@ async def read_item(item_id: int, name: str):
 ```
 
 输入网址，无法访问“detail，Not Found”
-![[Pasted image 20241115211112.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch2/04.png)
 添加/docs地址后，可以在Item_id填入2,name填入tony，并Execute。
 
-![[Pasted image 20241115211059.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch2/05.png)
 
 备注：教程内容，实际中使用单元测试完成
 ```python
@@ -173,7 +173,7 @@ def test_read_item_large_item_id():
 ```bash
 tox
 ```
-![[Pasted image 20241115212235.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch2/06.png)
 source control 将代码推送到github。
 
 ###  2.1.3 单个请求体参数
@@ -193,7 +193,7 @@ async def read_item(item_id: Annotated[int, Body()]):
  fastapi dev requestBody3.py
 ```
 添加/docs，可以在Request body填入5 并Execute。
-![[Pasted image 20241115213409.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch2/07.png)
 
 备注：教程内容，实际中使用单元测试完成
 ```python
@@ -296,7 +296,7 @@ def test_read_item_large_id():
 	assert response.json() == {"item_id": 9999999999999999999}
 ```
 
-![[Pasted image 20241115232025.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch2/08.png)
 AI 生成的测试代码不一定全对。
 source control 将代码推送到github。
 
@@ -319,7 +319,7 @@ async def read_item(item_id: Annotated[int, Body()], name: Annotated[str, Body()
 ```
 添加/docs，可以在Request body填入{"item_id": 5,"name": "张三"} 并Execute。
 
-![[Pasted image 20241115234227.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch2/09.png)
 
 备注：教程内容，实际中使用单元测试完成
 ```python
@@ -393,7 +393,7 @@ def test_read_item_large_item_id():
 	assert response.json() == {"item_id": 9999999999999999999, "name": "Foo"}
 ```
 
-![[Pasted image 20241115235357.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch2/10.png)
 source control 将代码推送到github。
 ## 2.1.5 单个Pydantic模型请求体参数
 
@@ -414,9 +414,9 @@ async def read_item(item: Item):
 
 
 
-![[Pasted image 20241115171915.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch2/11.png)
 
-![[Pasted image 20241115171949.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch2/12.png)
 
 
 测试代码
@@ -491,7 +491,7 @@ def test_create_item_missing_required_field():
     assert response.status_code == 422  # 422 Unprocessable Entity
 ```
 
-![[Pasted image 20241115170353.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch2/13.png)
 
 3. tongyi
 ```python
@@ -534,7 +534,7 @@ def test_read_item_invalid_input(payload, expected_status):
 tox
 ```
 
-![[Pasted image 20241116002652.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch2/14.png)
 source control 将代码推送到github。
 
 ## 2.1.6 混合使用Path、Query和请求体参数
