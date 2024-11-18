@@ -65,8 +65,7 @@ def test_create_user_invalid_input(payload, expected_status):
 	assert response.status_code == expected_status
 ```
  
-
-![[Pasted image 20241117002839.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch3/01.png)
 
 # 3.2 多个模型
 
@@ -141,10 +140,10 @@ if expected_response is not None:
 	assert response.json() == expected_response
 ```
 
-![[Pasted image 20241119005208.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch3/02.png)
 
 
-![[Pasted image 20241119010724.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch3/03.png)
 # 3.3. 响应状态码
 
 可以在以下任意的路径操作中使用 status_code 参数来声明用于响应的 HTTP 状态码
