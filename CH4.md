@@ -147,7 +147,7 @@ ruff check . --fix
 pytest tests/test_postform1.py
 ```
 结果截图
-![[Pasted image 20241121000156.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch4/01.png)
  推送代码到github。
 
 # 4.2 请求文件
@@ -195,8 +195,7 @@ ruff check . --fix
 pytest tests/test_postfile1.py
 ```
 结果截图
-
-![[Pasted image 20241121001227.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch4/02.png)
  推送代码到github。
  
 ## 4.2.2 可选文件上传 single
@@ -257,7 +256,7 @@ pytest tests/test_postfile2.py
 ```
 结果截图
 
-![[Pasted image 20241121002150.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch4/03.png)
  推送代码到github。
  
 ## 4.2.3 可选文件上传 multi
@@ -316,7 +315,7 @@ pytest tests/test_postfile3.py
 ```
 结果截图
 
-![[Pasted image 20241121002552.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch4/04.png)
  推送代码到github。
 
 # 4.3 请求表单和文件
@@ -389,5 +388,5 @@ ruff check . --fix
 pytest tests/test_postfile4.py
 ```
 结果截图
-![[Pasted image 20241121003749.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch4/05.png)
  推送代码到github。
