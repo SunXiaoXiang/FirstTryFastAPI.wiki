@@ -80,8 +80,8 @@ say=Hi&to=Mom
 `Content-Type` 标头指示发送到服务器的资源类型，application/x-www-form-urlencoded：已编码为 URL 参数的表单数据
 如果您需要发送密码（或任何其他敏感数据），切勿使用 `GET` 方法，否则可能会将其显示在 URL 栏中，这将非常不安全。
 如果您需要发送大量数据，则首选 `POST` 方法，因为某些浏览器会限制 URL 的大小。此外，许多服务器会限制它们接受的 URL 的长度。
-  8. 无论选择get 或 post 方法，服务器都会收到一个字符串，该字符串将被解析，以便将数据作为键/值对列表获取
-  9. 使用 HTML 表单发送文件是一种特殊情况。文件是二进制数据 — 或被视为二进制数据 — 而所有其他数据都是文本数据。由于 HTTP 是一种文本协议，因此处理二进制数据有特殊要求。
+      8. 无论选择get 或 post 方法，服务器都会收到一个字符串，该字符串将被解析，以便将数据作为键/值对列表获取
+      9. 使用 HTML 表单发送文件是一种特殊情况。文件是二进制数据 — 或被视为二进制数据 — 而所有其他数据都是文本数据。由于 HTTP 是一种文本协议，因此处理二进制数据有特殊要求。
 	  1. 发送文件时，将 [`method`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form#method) 属性设置为 `POST`，因为文件内容不能放在 URL 参数中
 	  2. 发送文件时，将 [`enctype`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/form#enctype) 的值设置为 `multipart/form-data` ，因为数据将被拆分为多个部分，每个文件一个部分，一个用于表单正文中包含的文本数据（如果文本也输入到表单中）
 	  3. 发送文件时，包括一个或多个 [`<input type=“file”>`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/file) 控件，以允许用户选择要上传的文件。
