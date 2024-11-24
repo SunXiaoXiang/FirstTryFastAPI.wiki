@@ -97,7 +97,7 @@ ruff check . --fix
 pytest tests/test_dependencies1.py
 ```
 结果截图
-![[Pasted image 20241124013505.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch5/01.png)
 
 # 5.2 类作为依赖注入
 
@@ -177,7 +177,7 @@ pytest tests/test_dependencies2.py
 ```
 结果截图
 
-![[Pasted image 20241124153413.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch5/02.png)
 比较重构完的dependencies2.py和教程上的写法（如下图）有一定的差异。
 ```python
 from fastapi import Depends, FastAPI
@@ -347,7 +347,7 @@ ruff check . --fix
 pytest tests/test_dependencies3.py
 ```
 结果截图
-![[Pasted image 20241124205319.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch5/03.png)
 测试未通过，检查代码后发现。LLM 生成的 pytest case 当 P 是默认值 None 时, 下面代码 if 为 false。
 ```python
 # FastAPI Class as Dependencies的写法
@@ -379,7 +379,7 @@ ruff check . --fix
 pytest tests/test_dependencies3.py
 ```
 结果截图
-![[Pasted image 20241124205827.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch5/04.png)
 结果通过。
 
 # 5.3 子依赖项
@@ -483,7 +483,7 @@ ruff check . --fix
 pytest tests/test_subdependencies1.py
 ```
 结果截图
-![[Pasted image 20241124212935.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch5/05.png)
 
 多个依赖项有一个公共的子依赖项，**FastAPI** 将知道每个请求只调用该子依赖项一次。
 它会将返回的值保存在 “cache” 中，并将其传递给该特定请求中需要它的所有 “依赖项”，而不是为同一请求多次调用依赖项。
@@ -573,7 +573,7 @@ pytest tests/test_pathdependencies1.py
 ```
 结果截图
 
-![[Pasted image 20241124220303.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch5/06.png)
 
 # 5.5 全局依赖
 Global Dependencies
@@ -663,5 +663,5 @@ ruff check . --fix
 pytest tests/test_globaldependecies1.py
 ```
 结果截图
-![[Pasted image 20241124221205.png]]
+![](https://github.com/SunXiaoXiang/FirstTryFastAPI/blob/main/imgs/ch5/07.png)
 
